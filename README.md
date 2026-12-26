@@ -23,6 +23,7 @@
   
 ### ~ Web Dev Stack ~
   Next.js | TypeScript | Tailwind CSS | Node.js | Shopify Storefront API | Klaivyo API
+  [Github Repo](https://github.com/woshicat/woshicat_official)
 <br><br>
 
 ## About Me!
